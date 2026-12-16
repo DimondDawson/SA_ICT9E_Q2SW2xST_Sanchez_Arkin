@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Q2 Seatwork 2</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-sm navbar-dark site-navbar">
+    <div class="container-fluid">
+        <img src="https://encrypted-tbn2.gstatic.com/faviconV2?url=https://dreamfibre.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL" alt="DreamFibre logo" height="50" width="50">
+        <form class="d-flex ms-auto">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-primary" type="button">Search</button>
+        </form>
+    </div>
+</nav>
+
+<div class="container-fluid mt-3 page-content">
+    <section class="office-hours mx-auto" aria-labelledby="office-hours-heading">
+        <h2 class="office-hours-heading text-center mb-3" id="office-hours-heading">University Office Hours</h2>
+        <p class="text-center text-white mb-2 page-heading">Tentative schedule; department hours vary and official hours will be announced.</p>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered text-center align-middle mb-0 office-hours-table">
+                <thead class="table-primary">
+                    <tr>
+                        <th scope="col">Department</th>
+                        <th scope="col">Monday–Thursday</th>
+                        <th scope="col">Friday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Registrar</th>
+                        <td>8:00 AM – 5:30 PM</td>
+                        <td>8:00 AM – 5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Admissions</th>
+                        <td>9:00 AM – 6:00 PM</td>
+                        <td>9:00 AM – 5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Academic Advising</th>
+                        <td>8:00 AM – 6:00 PM</td>
+                        <td>8:00 AM – 5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Student Services</th>
+                        <td>9:00 AM – 6:00 PM</td>
+                        <td>9:00 AM – 5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Financial Aid</th>
+                        <td>8:30 AM – 5:30 PM</td>
+                        <td>8:30 AM – 4:30 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Library</th>
+                        <td>7:00 AM – 6:00 PM</td>
+                        <td>8:00 AM – 5:00 PM</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Administration</th>
+                        <td>8:00 AM – 5:00 PM</td>
+                        <td>8:00 AM – 4:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <header class="enrollment-heading text-center text-white my-4 page-heading">
+        <div class="d-flex justify-content-center align-items-center gap-3">
+            <img class="enrollment-logo" src="https://encrypted-tbn2.gstatic.com/faviconV2?url=https://dreamfibre.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL" alt="">
+            <h1 class="mb-0">DFCU Student Enrollment Form</h1>
+        </div>
+        <p class="mt-3 mb-0">Review the information below for future enrollment at DreamFibre Crystal University.</p>
+    </header>
+
+    <section class="enrollment-form-panel p-4 mb-5" id="enrollment" aria-labelledby="student-information-heading">
+        <p class="alert alert-info" role="note">Form preview only. Applications are not currently being accepted. Do not enter real personal information; this page does not submit or store form data.</p>
+        <form id="enrollment-form">
+            <h2 class="h5 mb-3" id="student-information-heading">Student Information</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label" for="first-name">First Name</label>
+                    <input class="form-control" id="first-name" type="text" placeholder="John" autocomplete="given-name" required>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label" for="last-name">Last Name</label>
+                    <input class="form-control" id="last-name" type="text" placeholder="Doe" autocomplete="family-name" required>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label" for="birth-date">Date of Birth</label>
+                    <input class="form-control" id="birth-date" type="date" required>
+                </div>
+                <div class="col-md-8">
+                    <label class="form-label" for="program">Program of Interest</label>
+                    <input class="form-control" id="program" type="text" placeholder="e.g., Computer Science or Environmental Studies" required>
+                </div>
+            </div>
+
+            <h2 class="h5 mt-4 mb-3">Contact Details</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label" for="email">Email Address</label>
+                    <input class="form-control" id="email" type="email" placeholder="example@yourmail.com" autocomplete="email" required>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label" for="phone">Contact Number</label>
+                    <input class="form-control" id="phone" type="tel" placeholder="+02 123-4567-809" autocomplete="tel" required>
+                </div>
+            </div>
+
+            <h2 class="h5 mt-4 mb-3">Other Information</h2>
+            <div class="mb-3">
+                <label class="form-label" for="previous-institution">Previous Institution <span class="text-muted">(Optional)</span></label>
+                <input class="form-control" id="previous-institution" type="text" placeholder="e.g. Name of your previous university (optional)">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="additional-information">Additional Information <span class="text-muted">(Optional)</span></label>
+                <textarea class="form-control" id="additional-information" rows="3" placeholder="e.g. Relevant academic details (optional)"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Submit & Review Responses</button>
+        </form>
+    </section>
+</div>
+
+<div class="response-overlay" id="response-overlay" role="dialog" aria-modal="true" aria-labelledby="response-title" hidden>
+    <div class="response-modal">
+        <div class="response-modal-header">
+            <h2 class="h4 mb-0" id="response-title">Your Responses</h2>
+            <button type="button" class="response-close" id="response-close" aria-label="Close responses">&times;</button>
+        </div>
+        <dl class="response-details" id="response-details"></dl>
+    </div>
+</div>
+
+<footer class="text-center text-white py-4 mt-4 mt-auto site-footer">
+    <p class="fw-bold mb-2">WEBSITE IN PROGRESS</p>
+    <p class="mb-0">©DreamFibre Crystal University (2041) · Sonoma County, California · ©DreamFibre Inc.</p>
+</footer>
+
+<script>
+    const enrollmentForm = document.getElementById("enrollment-form");
+    const responseOverlay = document.getElementById("response-overlay");
+    const responseDetails = document.getElementById("response-details");
+    const responseClose = document.getElementById("response-close");
+    let previouslyFocused = null;
+
+    const responseFields = [
+        ["First Name", "first-name"],
+        ["Last Name", "last-name"],
+        ["Date of Birth", "birth-date"],
+        ["Program of Interest", "program"],
+        ["Email Address", "email"],
+        ["Contact Number", "phone"],
+        ["Previous Institution", "previous-institution"],
+        ["Additional Information", "additional-information"]
+    ];
+
+    function closeResponseOverlay() {
+        responseOverlay.hidden = true;
+        document.body.style.overflow = "";
+        if (previouslyFocused) {
+            previouslyFocused.focus();
+        }
+    }
+
+    enrollmentForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        responseDetails.replaceChildren();
+
+        responseFields.forEach(([label, id]) => {
+            const value = document.getElementById(id).value.trim();
+            const term = document.createElement("dt");
+            const description = document.createElement("dd");
+            term.textContent = label;
+            description.textContent = value || "Not provided";
+            responseDetails.append(term, description);
+        });
+
+        previouslyFocused = document.activeElement;
+        responseOverlay.hidden = false;
+        document.body.style.overflow = "hidden";
+        responseClose.focus();
+    });
+
+    responseClose.addEventListener("click", closeResponseOverlay);
+    responseOverlay.addEventListener("click", (event) => {
+        if (event.target === responseOverlay) {
+            closeResponseOverlay();
+        }
+    });
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !responseOverlay.hidden) {
+            closeResponseOverlay();
+        }
+    });
+</script>
+</body>
+</html>

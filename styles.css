@@ -1,0 +1,190 @@
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background:
+        linear-gradient(rgba(223, 224, 224, 0.25), rgba(225, 249, 250, .25)),
+        url("https://f4.bcbits.com/img/a3675772885_10.jpg") center / cover fixed;
+}
+
+.site-navbar {
+    background-color: #0f2a3c;
+}
+
+.site-navbar .btn-primary {
+    border-color: #1a77b6;
+    background-color: #1a77b6;
+    color: #ffffff;
+}
+
+.site-navbar .btn-primary:hover,
+.site-navbar .btn-primary:focus-visible {
+    border-color: #9af4ed;
+    background-color: #9af4ed;
+    color: #0f2a3c;
+}
+
+.page-content {
+    width: 100%;
+    max-width: 1225px;
+    flex: 1 0 auto;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.page-heading {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .7);
+}
+
+.office-hours {
+    max-width: 865px;
+    margin-top: 2rem;
+}
+
+.office-hours-heading {
+    padding: .35rem .5rem;
+    border-radius: .2rem;
+    background: rgba(15, 42, 60, .5);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    font-size: clamp(2.1rem, 3vw, 2.3rem);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .7);
+}
+
+.office-hours-table {
+    background-color: rgba(255, 255, 255, .94);
+    font-size: .9rem;
+}
+
+.enrollment-heading {
+    max-width: 865px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: .75rem .5rem;
+    border-radius: .2rem;
+    background: rgba(15, 42, 60, .5);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+}
+
+.enrollment-heading h1 {
+    font-size: clamp(1.7rem, 4vw, 2.7rem);
+}
+
+.enrollment-logo {
+    width: 3.75rem;
+    height: 3.75rem;
+    padding: 0;
+    border-radius: .75rem;
+    background: #0f2a3c;
+    object-fit: cover;
+}
+
+.enrollment-form-panel {
+    max-width: 865px;
+    margin-right: auto;
+    margin-left: auto;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: .35rem;
+    background: rgba(248, 252, 255, .82);
+    backdrop-filter: blur(5px);
+}
+
+.content-panel {
+    background-color: rgba(248, 252, 255, .92) !important;
+}
+
+.site-footer {
+    border-top: 4px solid #56d8e6;
+    background: rgba(15, 42, 60, .94);
+}
+
+.response-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: rgba(15, 42, 60, .72);
+    backdrop-filter: blur(8px);
+}
+
+.response-overlay[hidden] {
+    display: none;
+}
+
+.response-modal {
+    width: min(680px, 100%);
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: .35rem;
+    background: #f8fcff;
+    box-shadow: 0 24px 70px rgba(15, 42, 60, .35);
+}
+
+.response-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #dbe8ee;
+    color: #0f2a3c;
+}
+
+.response-close {
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: 0 0 auto;
+    border: 0;
+    border-radius: 50%;
+    background: #dff2f4;
+    color: #0f2a3c;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.response-close:hover,
+.response-close:focus-visible {
+    background: #9af4ed;
+}
+
+.response-details {
+    display: grid;
+    grid-template-columns: minmax(150px, .8fr) minmax(0, 1.2fr);
+    margin: 0;
+    padding: 1rem 1.5rem 1.5rem;
+}
+
+.response-details dt,
+.response-details dd {
+    margin: 0;
+    padding: .65rem .5rem;
+    border-bottom: 1px solid #e6eff2;
+}
+
+.response-details dt {
+    color: #4a6574;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.response-details dd {
+    color: #0f2a3c;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 575.98px) {
+    .enrollment-heading > div {
+        flex-direction: column;
+    }
+
+    .office-hours-table {
+        font-size: .78rem;
+    }
+}
